@@ -1,0 +1,47 @@
+
+<!doctype html>
+<html lang="en" id="htmlTag">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/index.css">
+    <title>active-status</title>
+  </head>
+  <body class="dark:bg-black bg-blue-100">
+    <!-- darkTheme -->
+    <div id="root" class="p-5 max-w-7xl m-auto dark:text-white ">
+      <div class="max-w-7xl bg-white dark:bg-gray-500 m-auto p-2 rounded flex justify-between">
+        <img class="w-30" src="./public/images/logo.svg" alt="">
+        <img id="darkTheme" class="w-8 rounded-full bg-amber-100 p-2 cursor-pointer dark:bg-amber-400 dark:hover:bg-amber-100 hover:bg-amber-400 transition duration-300 ease-in-out" src="./public/images/icon-moon.svg" alt="">
+      </div>
+    <!-- darkTheme ended -->
+
+      <!-- menu list -->
+      <div class="flex justify-between dark:text-white my-5">
+        <h1 class="text-2xl font-bold bg-">Extensions List</h1>
+
+        <div class="flex gap-3 dark:text-white">
+          <span class="all bg-red-400 dark:bg-gray-500 px-4 py-0.5 hover:bg-red-400 cursor-pointer rounded-full font-bold">All</span>
+          <span class="active bg-white dark:bg-gray-500 px-2 py-0.5 hover:bg-red-400 cursor-pointer rounded-full font-bold">Active</span>
+          <span class="inactive bg-white dark:bg-gray-500 px-2 py-0.5 hover:bg-red-400 cursor-pointer rounded-full font-bold">Inactive</span>
+        </div>
+        
+      </div>
+      <!-- menu list ended -->
+
+      <!-- Extenstion List -->
+      <div id="gridBox" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+        
+      </div>
+      <!-- Extension List ended -->
+
+
+
+
+
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script src="./src/script.js"></script>
+  </body>
+</html>
